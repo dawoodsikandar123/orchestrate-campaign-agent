@@ -1,5 +1,5 @@
 # HackerRank Orchestrate December 2026
-A hackathon project. An AI agent that decides which ads to fund, in which markets and with how much budget.
+A hackathon project. An AI agent that decides which ads to fund in which markets and with how much budget.
 
 ## My Participation in HackerRank Orchestrate
 This repo has my campaign agent. I made it during the HackerRank Orchestrate December 2026 hackathon.
