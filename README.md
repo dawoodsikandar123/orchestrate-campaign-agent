@@ -2,17 +2,21 @@
 
 This is my hackathon project. I made an AI agent that decides which ads should get money in which markets.
 
-## My participation
+## My Participation in HackerRank Orchestrate
 
-I took part in HackerRank Orchestrate December 2026. It was a 24 hour online hackathon. 
+I took part in HackerRank Orchestrate December 2026. It was a 24 hour online hackathon.
 
-The problem was "Are the Campaigns Working?"
+The problem was "Are the Campaigns Working?".
 
 Official link: https://www.hackerrank.com/hackerrank-orchestrate-december26
 
-Dates: December 12 to 13 2026
+## Event Overview
 
-## Project info
+- Dates: December 12 to 13 2026
+- Format: 24 hour online hackathon
+- Problem: "Are the Campaigns Working?"
+
+## Project Info
 
 | Field | Details |
 |---|---|
@@ -21,7 +25,7 @@ Dates: December 12 to 13 2026
 | Platform | HackerRank |
 | Date | December 12 to 13 2026 |
 | Type | Hackathon project |
-| AI | LLM API. Brain is separate so any user can add their own API key |
+| AI Technology | LLM API |
 | Language | Python |
 
 ## Result
@@ -36,36 +40,53 @@ My final rank was 2559 out of 4459. My score was 51.5 out of 100.
 
 [View full certificate](certificate.png)
 
-## Problem and solution
+## Problem & Solution
 
 Problem: A company runs many ads in different markets. Someone has to decide which ads to fund and how much money to give. There are limits also. Doing this by hand for 500 cases takes a lot of time.
 
 Solution: My agent reads the data first. Then code does the calculations. After that the LLM takes the decision. In the end a checker checks the decision before saving it.
 
-## How it works
+## How It Works
 
-First tools.py reads ads and markets and reports from SQLite files.
+### Tools
 
-Then metrics.py does the calculations and makes one pack of evidence. Reports after the decision date are hidden so future data does not change the decision.
+tools.py reads ads and markets and reports from SQLite files.
 
-Then brain.py sends this evidence to the LLM. The LLM decides where the money should go. Nothing is hard coded and it is not rule based.
+### Metrics
 
-In the end checker.py checks the budget and limits. If something is wrong it is fixed or sent back.
+metrics.py does the calculations and makes one pack of evidence. Reports after the decision date are hidden so future data does not change the decision.
+
+### Brain
+
+brain.py sends this evidence to the LLM. The LLM decides where the money should go. Nothing is hard coded and it is not rule based.
 
 The brain is separate from the rest of the agent. Any user can enter their own API key and the rest of the code stays the same.
 
-## Features
+### Checker
+
+checker.py checks the budget and limits. If something is wrong it is fixed or sent back.
+
+## Implemented Features
+
+### Data and Metrics
 
 - Reads data from SQLite with SQL queries
 - Finds cost per order for each ad and market
 - Checks if the limit is crossed or not
 - Hides future data
-- LLM takes the budget decision with a reason
-- Brain is separate. User can add their own API key
-- If both ads fail agent can give no money
-- Budget and caps are checked before saving
 
-## Project structure
+### Decision Making
+
+- LLM takes the budget decision with a reason
+- If both ads fail agent can give no money
+
+### Validation
+
+- Budget is checked before saving
+- Caps are checked before saving
+- Wrong decision is sent back for fixing
+
+## Project Structure
 
 ```
 orchestrate-campaign-agent/
@@ -81,7 +102,7 @@ orchestrate-campaign-agent/
 └── README.md
 ```
 
-## What I learned
+## What I Learned
 
 I learned that an agent should not be only rules. It should also not depend only on the model. Code is good for calculations and checking. The model is good for understanding and deciding.
 
