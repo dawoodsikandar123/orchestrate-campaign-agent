@@ -8,13 +8,18 @@ I took part in HackerRank Orchestrate December 2026. It was a 24 hour online hac
 
 The problem was "Are the Campaigns Working?".
 
-Official link: https://www.hackerrank.com/hackerrank-orchestrate-december26
+🔗 Official Hackathon Link: https://www.hackerrank.com/hackerrank-orchestrate-december26
+
+## Featured On LinkedIn
+
+📣 [Check out the LinkedIn post here](https://www.linkedin.com/posts/dawoodsikandar_hackerrank-aiagent-hackathon-activity-7538716894275575809-KIP8)
 
 ## Event Overview
 
-- Dates: December 12 to 13 2026
-- Format: 24 hour online hackathon
-- Problem: "Are the Campaigns Working?"
+- **Dates:** December 12 to 13 2026
+- **Hosted on:** HackerRank
+- **Format:** 24 hour online hackathon
+- **Problem:** "Are the Campaigns Working?"
 
 ## Project Info
 
@@ -30,7 +35,7 @@ Official link: https://www.hackerrank.com/hackerrank-orchestrate-december26
 
 ## Result
 
-Leaderboard: https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard?name=Dawood+Sik
+🔗 Leaderboard: https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard?name=Dawood+Sik
 
 My final rank was 2559 out of 4459. My score was 51.5 out of 100.
 
@@ -38,7 +43,7 @@ My final rank was 2559 out of 4459. My score was 51.5 out of 100.
 
 [![HackerRank Orchestrate December 2026 certificate](certificate.png)](certificate.png)
 
-[View full certificate](certificate.png)
+🔗 [View full certificate](https://drive.google.com/file/d/12nnATY4ap2VEcpfQPDUzsF76mIjXSa_e/view?usp=sharing)
 
 ## Problem & Solution
 
@@ -111,3 +116,5 @@ This was my first proper step in learning AI agents. I am still learning through
 ## Author
 
 Dawood Sikandar
+
+Developed for the HackerRank Orchestrate December 2026 hackathon on HackerRank.
