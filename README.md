@@ -96,17 +96,16 @@ checker.py checks the budget and limits. If something is wrong it is fixed or se
 ```
 orchestrate-campaign-agent/
 ├── code/
-│   ├── tools.py
-│   ├── metrics.py
-│   ├── brain.py
-│   ├── agent.py
-│   ├── checker.py
-│   └── run_samples.py
+│   ├── tools.py          # Reads data from SQLite files
+│   ├── metrics.py        # Does calculations and makes evidence pack
+│   ├── brain.py          # Talks to LLM with your own API key
+│   ├── agent.py          # Connects all parts and runs one case
+│   ├── checker.py        # Checks budget and limits
+│   └── run_samples.py    # Runs sample cases
 ├── certificate.png
 ├── .gitignore
 └── README.md
 ```
-
 ## What I Learned
 
 I learned that an agent should not be only rules. It should also not depend only on the model. Code is good for calculations and checking. The model is good for understanding and deciding.
